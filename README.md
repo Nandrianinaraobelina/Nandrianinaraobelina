@@ -86,7 +86,7 @@
   <br />
 
   <img
-    src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&size=16&duration=2000&pause=600&color=00FFCC&center=true&vCenter=true&width=600&lines=%5B1%5D+Développeur+Web+%26+Mobile;%5B2%5D+Cybersécurité+%26+Backend;%5B3%5D+Java+%2F+Spring+Boot+%2F+Express.js;%5B4%5D+Dart+%2F+Flutter;%5B5%5D+Apprentissage+continu+⚡"
+    src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&size=16&duration=2000&pause=600&color=00FFCC&center=true&vCenter=true&width=600&lines=%5B1%5D+Développeur+Web+%26+Mobile;%5B2%5D+Cybersécurité+%26+Backend;%5B3%5D+Java+%2F+Spring+Boot+%2F+Express.js;%5B4%5D+Dart+%2F+Flutter;%5B5%5D+Apprentissage+continu"
     alt="Compétences et progression"
   />
 </div>
